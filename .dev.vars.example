@@ -1,0 +1,5 @@
+# Copy to ".dev.vars" for local development (this file is git-ignored). Use Paystack TEST keys here.
+PAYSTACK_SECRET_KEY=paste-your-paystack-test-secret-key-here
+PAYSTACK_PLAN_CODE=PLN_xxxxxxxxxxxxxxx
+# While building, set to "false" to show every listing without a paid fee:
+# REQUIRE_SUBSCRIPTION=false
