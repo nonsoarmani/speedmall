@@ -1,21 +1,34 @@
 {
-  "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "speedmall",
-  "compatibility_date": "2026-12-01",
-  "pages_build_output_dir": "./dist",
-  "d1_databases": [
-    {
-      "binding": "DB",
-      "database_name": "speedmall",
-      // Replace with the id printed by: npx wrangler d1 create speedmall
-      "database_id": "00000000-0000-0000-0000-000000000000",
-      "migrations_dir": "migrations"
-    }
-  ],
-  "r2_buckets": [
-    { "binding": "IMAGES", "bucket_name": "speedmall-images" }
-  ],
-  "vars": {
-    "REQUIRE_SUBSCRIPTION": "true"
-  }
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "speedmall",
+	"compatibility_date": "2026-12-01",
+	"pages_build_output_dir": "./dist",
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "speedmall",
+			// Replace with the id printed by: npx wrangler d1 create speedmall
+			"database_id": "fa59b156-6c62-4689-8958-788e545a3734",
+			"migrations_dir": "migrations"
+		},
+		{
+			"binding": "no",
+			"database_name": "speedmall",
+			"database_id": "fa59b156-6c62-4689-8958-788e545a3734",
+			"remote": true
+		}
+	],
+	"r2_buckets": [
+		{
+			"binding": "IMAGES",
+			"bucket_name": "speedmall-images"
+		},
+		{
+			"bucket_name": "speedmall-images",
+			"binding": "speedmall_images"
+		}
+	],
+	"vars": {
+		"REQUIRE_SUBSCRIPTION": "true"
+	}
 }
